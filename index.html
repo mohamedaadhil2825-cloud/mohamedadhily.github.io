@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Mohamed Adhil Y – Portfolio</title>
+<style>
+* { box-sizing: border-box; margin: 0; padding: 0; }
+body { font-family: 'Segoe UI', Arial, sans-serif; color: #1a1a1a; background: #f9f9f7; }
+a { color: #1a73e8; text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.hero { padding: 3.5rem 2rem 2.5rem; text-align: center; background: #fff; border-bottom: 1px solid #e8e8e4; }
+.avatar { width: 80px; height: 80px; border-radius: 50%; background: #dbeafe; display: flex; align-items: center; justify-content: center; font-size: 28px; font-weight: 600; color: #1d4ed8; margin: 0 auto 1rem; }
+.hero h1 { font-size: 26px; font-weight: 600; margin-bottom: 6px; }
+.hero .subtitle { font-size: 15px; color: #555; margin-bottom: 1.2rem; }
+.badges { display: flex; gap: 8px; justify-content: center; flex-wrap: wrap; margin-bottom: 1.2rem; }
+.badge { font-size: 12px; padding: 4px 14px; border-radius: 20px; background: #f1f1ee; border: 1px solid #e0e0da; color: #555; }
+.contact-row { display: flex; gap: 20px; justify-content: center; flex-wrap: wrap; }
+.contact-item { font-size: 13px; color: #555; display: flex; align-items: center; gap: 6px; }
+
+section { padding: 2rem; max-width: 800px; margin: 0 auto; }
+section + section { border-top: 1px solid #e8e8e4; }
+section h2 { font-size: 11px; font-weight: 600; color: #888; text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: 1.25rem; }
+
+.about-text { font-size: 15px; line-height: 1.8; color: #333; }
+
+.skills-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 10px; }
+.skill-card { background: #fff; border-radius: 10px; padding: 14px; border: 1px solid #e8e8e4; }
+.skill-name { font-size: 13px; font-weight: 600; margin-bottom: 3px; }
+.skill-detail { font-size: 12px; color: #777; }
+
+.exp-card { background: #fff; border: 1px solid #e8e8e4; border-radius: 12px; padding: 1.1rem 1.25rem; margin-bottom: 12px; }
+.exp-header { display: flex; justify-content: space-between; align-items: flex-start; gap: 8px; margin-bottom: 4px; }
+.exp-title { font-size: 15px; font-weight: 600; }
+.exp-date { font-size: 12px; color: #999; white-space: nowrap; }
+.exp-company { font-size: 13px; color: #1a73e8; margin-bottom: 10px; }
+.exp-bullets { list-style: none; padding: 0; }
+.exp-bullets li { font-size: 13px; color: #555; padding: 3px 0 3px 16px; position: relative; line-height: 1.6; }
+.exp-bullets li::before { content: "•"; position: absolute; left: 4px; color: #bbb; }
+
+.creative-placeholder { background: #f9f9f7; border-radius: 12px; border: 1px dashed #ccc; padding: 2rem; text-align: center; color: #aaa; font-size: 14px; margin-bottom: 12px; }
+
+.two-col { display: grid; grid-template-columns: 1fr 1fr; gap: 12px; }
+
+.interest-list { display: flex; flex-wrap: wrap; gap: 8px; }
+.interest-tag { font-size: 13px; padding: 6px 14px; border-radius: 20px; background: #fff; border: 1px solid #e8e8e4; color: #333; }
+
+.lang-row { display: flex; justify-content: space-between; align-items: center; padding: 10px 0; border-bottom: 1px solid #f0f0ec; }
+.lang-row:last-child { border-bottom: none; }
+.lang-name { font-size: 14px; font-weight: 600; }
+.lang-level { font-size: 12px; color: #777; }
+
+footer { text-align: center; padding: 2rem; font-size: 12px; color: #aaa; border-top: 1px solid #e8e8e4; }
+
+@media (max-width: 500px) {
+  .two-col { grid-template-columns: 1fr; }
+  .exp-header { flex-direction: column; }
+  .contact-row { gap: 12px; }
+}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="avatar">MA</div>
+  <h1>Mohamed Adhil Y</h1>
+  <p class="subtitle">MBA Candidate &middot; Logistics & Supply Chain &middot; Marketing</p>
+  <div class="badges">
+    <span class="badge">Distribution & Logistics</span>
+    <span class="badge">Content Creation</span>
+    <span class="badge">Video Editing</span>
+  </div>
+  <div class="contact-row">
+    <span class="contact-item">📞 9787099025</span>
+    <span class="contact-item">✉️ <a href="mailto:mohamedadhil550@gmail.com">mohamedadhil550@gmail.com</a></span>
+    <span class="contact-item">📍 Chennai, Tamil Nadu</span>
+    <span class="contact-item">🔗 <a href="https://www.linkedin.com/in/mohamedaadhily" target="_blank">LinkedIn</a></span>
+  </div>
+</div>
+
+<section>
+  <h2>About Me</h2>
+  <p class="about-text">MBA candidate specializing in Logistics & Supply Chain and Marketing, with hands-on experience in distribution operations and perishable goods handling. I bring a unique combination of supply chain knowledge and creative skills in video editing and content creation. A motivated fresher seeking a logistics internship to apply real-world experience and academic knowledge in a professional environment.</p>
+</section>
+
+<section>
+  <h2>Skills</h2>
+  <div class="skills-grid">
+    <div class="skill-card">
+      <div class="skill-name">🚚 Distribution & Logistics</div>
+      <div class="skill-detail">Inventory, last-mile delivery, stock rotation</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-name">📊 Microsoft Excel</div>
+      <div class="skill-detail">Data entry, basic formulas, spreadsheet management</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-name">📝 Microsoft Word</div>
+      <div class="skill-detail">Documentation & report preparation</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-name">📽️ PowerPoint</div>
+      <div class="skill-detail">Basic presentations and report design</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-name">🎬 Video Editing</div>
+      <div class="skill-detail">DaVinci Resolve (basic)</div>
+    </div>
+    <div class="skill-card">
+      <div class="skill-name">📸 Content Creation</div>
+      <div class="skill-detail">Social media & promotional content</div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <h2>Experience</h2>
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div class="exp-title">Distribution Assistant</div>
+      <div class="exp-date">2021 – 2024</div>
+    </div>
+    <div class="exp-company">Best Eggs &middot; Part-Time</div>
+    <ul class="exp-bullets">
+      <li>Distributed perishable goods (15-day shelf life) from godown to supermarkets across Chennai</li>
+      <li>Managed inbound stock from Erode and coordinated timely dispatch to retail outlets</li>
+      <li>Handled last-mile delivery across Mahendra City to Tambaram area</li>
+      <li>Ensured stock rotation to minimize wastage of perishable inventory</li>
+    </ul>
+  </div>
+
+  <div class="exp-card">
+    <div class="exp-header">
+      <div class="exp-title">Freelance Video Editor & Content Creator</div>
+      <div class="exp-date">2023 – 2024</div>
+    </div>
+    <div class="exp-company">Self-Employed</div>
+    <ul class="exp-bullets">
+      <li>Delivered video editing for events, marriages, reels, and promotional content</li>
+      <li>Handled photoshoots and podcast recording for college department promotions</li>
+      <li>Contributed video production for inter-college cultural events</li>
+      <li>Grew client base through referrals from friends to paid engagements</li>
+    </ul>
+  </div>
+</section>
+
+<section>
+  <h2>Creative Work</h2>
+  <div class="two-col">
+    <div class="creative-placeholder">🎬<br>Video editing samples<br><small>Add your best edited videos here</small></div>
+    <div class="creative-placeholder">📷<br>Photography / content<br><small>Add photos from shoots or events</small></div>
+  </div>
+</section>
+
+<section>
+  <h2>Education</h2>
+  <div class="exp-card">
+    <div class="exp-header">
+      <div class="exp-title">MBA &middot; Logistics & Supply Chain and Marketing</div>
+      <div class="exp-date">Expected 2027</div>
+    </div>
+    <div class="exp-company">B.S. Abdur Rahman Crescent Institute of Science and Technology, Chennai</div>
+  </div>
+  <div class="exp-card">
+    <div class="exp-header">
+      <div class="exp-title">BA &middot; Business Economics</div>
+      <div class="exp-date">2021 – 2024</div>
+    </div>
+    <div class="exp-company">The New College, Chennai</div>
+  </div>
+</section>
+
+<section>
+  <h2>Areas of Interest</h2>
+  <div class="interest-list">
+    <span class="interest-tag">Logistics & Distribution Operations</span>
+    <span class="interest-tag">Supply Chain Management</span>
+    <span class="interest-tag">Inventory Control</span>
+    <span class="interest-tag">Warehouse Management</span>
+    <span class="interest-tag">Digital Marketing</span>
+    <span class="interest-tag">Content Strategy</span>
+  </div>
+</section>
+
+<section>
+  <h2>Languages</h2>
+  <div class="lang-row">
+    <div class="lang-name">Tamil</div>
+    <div class="lang-level">Native language</div>
+  </div>
+  <div class="lang-row">
+    <div class="lang-name">English</div>
+    <div class="lang-level">Intermediate &middot; Read, write & communicate effectively</div>
+  </div>
+</section>
+
+<footer>
+  &copy; 2026 Mohamed Adhil Y &middot; Chennai, Tamil Nadu
+</footer>
+
+</body>
+</html>
